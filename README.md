@@ -129,7 +129,7 @@ Used DAX to calculate important business metrics, including:
 
 ## Dashboard Preview
 
-![Amazon-Style Sales Analytics Dashboard](Amazon_Sales_Analytics_Dashboard.png)
+![Amazon-Style Sales Analytics Dashboard](Amazon_Sales_Analytics_Dashboard.png.png)
 
 ## Project Files
 
