@@ -137,8 +137,8 @@ Used DAX to calculate important business metrics, including:
 - `import_to_mysql.py` – Imports cleaned data into MySQL.
 - `amazon_sales_analysis.sql` – SQL analysis queries.
 - `Amazon_Sales_Analytics_Dashboard.png` – Dashboard screenshot.
-- `Amazon_Sales_Analytics_Dashboard.pdf` – Dashboard PDF report.
-- `Amazon_Sales_Analytics_Dashboard.pbix` – Editable Power BI dashboard.
+- `powerbi/Amazon_Sales_Analytics_Dashboard.pdf` – Dashboard PDF report.
+- `powerbi/Amazon_Sales_Analytics_Dashboard.pbix` – Editable Power BI dashboard.
 - `visualizations/` – Python-generated charts.
 - `data/` – Dataset files.
 
